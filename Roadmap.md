@@ -1,6 +1,6 @@
 ### 0.1
 * [x] Basic functionality (normal and regex search, database, ...)
-* [ ] Option to show files/folders when search entry is empty
+* [x] Option to show files/folders when search entry is empty
 * [ ] Localization support
 
 ### 0.2
