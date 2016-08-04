@@ -3,6 +3,11 @@
 ```bash
 sudo apt install git build-essential automake autoconf libtool pkg-config intltool autoconf-archive libpcre3-dev libglib2.0-dev libgtk-3-dev libxml2-utils
 ```
+## Fedora
+```bash
+sudo dnf install automake autoconf intltool libtool autoconf-archive pkgconfig glib2-devel gtk3-devel
+```
+
 # 2. Get the source
 ```bash
 git clone https://github.com/cboxdoerfer/fsearch.git
