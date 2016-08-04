@@ -17,3 +17,12 @@
 ### 0.5
 * [ ] Search history
 * [ ] Bookmarks
+
+### 0.6
+* [ ] Thumbnails
+
+### 0.7
+* [ ] File properties window
+
+### 0.8
+* [ ] Icon view
