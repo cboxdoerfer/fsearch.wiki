@@ -13,6 +13,7 @@
 
 ### 0.4
 * [ ] Custom listview widget to improve performance
+* [ ] Drag and drop support
 
 ### 0.5
 * [ ] Search history
