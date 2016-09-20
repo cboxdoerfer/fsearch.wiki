@@ -8,7 +8,7 @@
 * [ ] Custom filters
 
 ### 0.3
-* [ ] inotify support to limit manual database updates to a minimum
+* [ ] inotify support (detect filesystem changes automatically) to limit manual database updates to a minimum
 * [ ] Make indexing certain data configurable (file size, mtime, ...)
 
 ### 0.4
