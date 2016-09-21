@@ -1,7 +1,7 @@
 ### 0.1
 * [x] Basic functionality (normal and regex search, database, ...)
 * [x] Option to show files/folders when search entry is empty
-* [ ] Don't block main thread while searching
+* [x] Don't block main thread while searching
 * [ ] Localization support
 
 ### 0.2
