@@ -28,3 +28,7 @@
 
 ### 0.8
 * [ ] Icon view
+
+### Stuff I'm still experimenting with that might happen at some point (or not)
+* [ ] Qt5 UI
+* [ ] libfsearch
