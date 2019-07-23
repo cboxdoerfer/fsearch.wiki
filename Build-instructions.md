@@ -8,6 +8,11 @@ sudo apt install git build-essential automake autoconf libtool pkg-config intlto
 sudo dnf install automake autoconf intltool libtool autoconf-archive pkgconfig glib2-devel gtk3-devel
 ```
 
+## openSUSE
+```bash
+sudo zypper install automake autoconf intltool libtool autoconf-archive pkgconfig glib2-devel gtk3-devel
+```
+
 # 2. Get the source
 ```bash
 git clone https://github.com/cboxdoerfer/fsearch.git
