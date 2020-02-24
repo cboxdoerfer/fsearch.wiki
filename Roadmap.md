@@ -2,7 +2,7 @@
 * [x] Basic functionality (normal and regex search, database, ...)
 * [x] Option to show files/folders when search entry is empty
 * [x] Don't block main thread while searching
-* [ ] Localization support
+* [x] Localization support
 
 ### 0.2
 * [ ] Custom query syntax (probably similar to Everything Search (https://www.voidtools.com/support/everything/searching/)
