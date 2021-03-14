@@ -11,7 +11,7 @@ Therefore there are currently multiple ways how to update the database:
 
 ### Periodically update database with systemd timer
 
-First you need to create a systemd unit knows how to execute a database update. In the command line enter the following:
+First you need to create a systemd unit so systemd knows how to execute a database update. In the command line enter the following:
 
 `systemctl --user edit --force --full fsearch_update_database.service`
 
