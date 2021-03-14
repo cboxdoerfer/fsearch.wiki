@@ -48,7 +48,7 @@ and enter the following content in the empty document:
     [Install]
     WantedBy=basic.target
 
-`OnBootSec=10min` means that the database update will launch the first time 10 minutes after the system booted and `OnUnitActiveSec=15min` means that from then on the database will be updated every 30minutes. You can customize those values according to your preference. After saving that document and closing the editor the timer is installed for your user account. In order to enable it enter:
+`OnBootSec=10min` means that the database update will launch the first time 10 minutes after the system booted and `OnUnitActiveSec=30min` means that from then on the database will be updated every 30minutes. You can customize those values according to your preference. After saving that document and closing the editor the timer is installed for your user account. In order to enable it enter:
 
 `systemctl --user enable --now fsearch_update_database.timer`
 
