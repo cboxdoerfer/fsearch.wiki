@@ -52,4 +52,4 @@ and enter the following content in the empty document:
 
 `systemctl --user enable --now fsearch_update_database.timer`
 
-That's it.
+That's it, now the database will be updated periodically in the background.
