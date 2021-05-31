@@ -12,6 +12,10 @@ sudo dnf install automake autoconf intltool libtool autoconf-archive pkgconfig g
 ```bash
 sudo zypper install automake autoconf intltool libtool autoconf-archive pkgconfig glib2-devel gtk3-devel
 ```
+## Arch Linux & Manjaro
+```bash
+sudo pacman -S git autoconf-archive intltool pcre gtk3
+```
 
 # 2. Get the source
 ```bash
