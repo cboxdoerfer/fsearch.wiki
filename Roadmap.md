@@ -13,7 +13,7 @@
 * [ ] Make indexing certain data configurable (file size, mtime, ...)
 
 ### 0.4
-* [ ] Custom listview widget to improve performance
+* [x] Custom listview widget to improve performance
 * [ ] Drag and drop support
 
 ### 0.5
