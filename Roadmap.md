@@ -5,7 +5,7 @@
 * [x] Localization support
 
 ### 0.2
-* [ ] Custom query syntax (probably similar to Everything Search (https://www.voidtools.com/support/everything/searching/)
+* [x] Custom query syntax (probably similar to Everything Search (https://www.voidtools.com/support/everything/searching/)
 * [ ] Custom filters
 
 ### 0.3
@@ -24,7 +24,7 @@
 * [ ] Thumbnails
 
 ### 0.7
-* [ ] File properties window
+* [x] File properties window
 
 ### 0.8
 * [ ] Icon view
