@@ -6,7 +6,7 @@
 
 ### 0.2
 * [x] Custom query syntax (probably similar to Everything Search (https://www.voidtools.com/support/everything/searching/)
-* [ ] Custom filters
+* [x] Custom filters
 
 ### 0.3
 * [ ] inotify support (detect filesystem changes automatically) to limit manual database updates to a minimum
