@@ -1,10 +1,13 @@
-# Normal and wildcard search
+# Normal and wildcard search (FSearch 0.2 and later)
 
 ## Operators
 
 | Operator  | Keyword | Description
 | ------------- | ------------- | ------------------------------------------------------------------------------------------ |
-| AND | _space_ | A _space_ character combines two search terms. Only results that match **both** search terms are returned
+| AND | _space_, `AND`, `&&` | An AND operator combines two search terms. Only results that match **both** search terms are returned.
+| OR | `OR`, `\|\|` | An OR operator combines two search terms. Results that match one or both search terms are returned.
+| NOT | `NOT`, `!` | A NOT operator negates the following search term.
+| Grouping | `(`, `)` | Search terms can be surrounded by parentheses to group them together.
 
 ## Wildcards
 
