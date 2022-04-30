@@ -24,7 +24,6 @@ cd fsearch
 ```
 # 3. Build (and install)
 ```bash
-meson builddir && cd builddir
-meson compile
-meson install
+meson builddir
+ninja -C builddir install
 ```
