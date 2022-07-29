@@ -13,8 +13,8 @@
 
 | Keyword | Description                      | Example
 | ------- | ---------------------------------|--------------------------------------------------- |
-| `*`     | Matches zero or more characters  | `*.pdf` matches `document.pdf` but also `.pdf`
-| `?`     | Matches exactly one character    | `k?ng` matches `king`, `kong`, `kung`, `k1ng`, etc.
+| `*`     | Matches zero or more characters  | `*.pdf` finds `document.pdf` but also `.pdf`
+| `?`     | Matches exactly one character    | `k?ng` finds `king`, `kong`, `kung`, `k1ng`, etc.
 
 ## Modifiers
 
@@ -22,13 +22,26 @@ Modifiers can be applied to a search term. They can also be chained: `folder:cas
 
 | Keyword                     | Description                      | Example
 | --------------------------- | -------------------------------- | --------------------------------------------------- |
-| `case:` <br /> `nocase:`    | Match case <br /> ignore case    | `case:Test` matches `TestDocument.odt` but not `testdocument.odt` <br /> `nocase:test` matches `TestDocument.odt` and `testdocument.odt`
-| `exact:`    | Exact match                      | `exact:test` matches `Test` and `test` but not `testdocument.odt`
-| `file:`     | Match files only                 | `file:test` matches a file named `test.odt` but won't find the folder `testfolder`
-| `folder:`   | Match folders only               | `file:test` matches a folder named `testfolder` but won't find the file `test.odt`
-| `path:` <br /> `nopath:`    | Match the full path <br />  Match only the file/folder name | `path:home` matches a folder named `home` and all its children
-| `regex:` <br /> `noregex:`    | Enable regular expression <br /> Disable regular expression <br /> <br />**Note:** All reserved characters used by the FSearch search syntax (e.g. `(`, `)`, `\`)  need to be escaped properly when they're used in the regular expression. This can be achieved by surrounding the whole expression with double quotes `"`. | `file:regex:".+\.pdf$"` matches all files which have the `pdf` extension <br /> 
+| `case:` <br /> `nocase:`    | Match case <br /> ignore case    | `case:Test` finds `TestDocument.odt` but not `testdocument.odt` <br /> `nocase:test` finds `TestDocument.odt` and `testdocument.odt`
+| `exact:`    | Exact match                      | `exact:test` finds `Test` and `test` but not `testdocument.odt`
+| `file:` <br /> `files:`    | Match files only                 | `file:test` finds a file named `test.odt` but won't find the folder `testfolder`
+| `folder:`  <br /> `folders:`  | Match folders only               | `file:test` finds a folder named `testfolder` but won't find the file `test.odt`
+| `path:` <br /> `nopath:`    | Match the full path <br />  Match only the file/folder name | `path:home` finds a folder named `home` and all its children
+| `regex:` <br /> `noregex:`    | Enable regular expression <br /> Disable regular expression <br /> <br />**Note:** All reserved characters used by the FSearch search syntax (e.g. `(`, `)`, `\`)  need to be escaped properly when they're used in the regular expression. This can be achieved by surrounding the whole expression with double quotes `"`. | `file:regex:".+\.pdf$"` finds all files which have the `pdf` extension <br /> 
 
+## Functions
+
+| Keyword                     | Description                      | Example
+| --------------------------- | -------------------------------- | --------------------------------------------------- |
+| `childcount:<num>`          | Search for all folders which have `<num>` children  | `childcount:1` finds all folders which only contain one file or folder
+| `childfilecount:<num>`       | Search for all folders which have `<num>` files as children  | `childfilecount:<=4` finds all folders which contain up to 4 files and an any number of folders
+| `childfoldercount:<num>`       | Search for all folders which have `<num>` folders as children  | `childfoldercount:10..20` finds all folders which contain 10 to 20 folders and an any number of files
+| `contenttype:<string>`       | Match the content type of files and folders <br /> The content type is the mime type of a file <br /> <br /> **Note:** Determining the content type of a file is an expensive operation and can take a long time. It's therefor advised to first narrow down the potential results (e.g. `path:/mnt/backup/documents contenttype:pdf`)  | `contenttype:text` finds all text files, like `text/plain` or `text/css`
+| `datemodified:<date>` <br /> `dm` | Search for all files and folders which have been modified at <date> | `dm:2020` finds all files and folders which have been modified in 2020
+| `empty:`  | Search for all folders which are empty |
+| `ext:<semi-colon-seperated-list>`  | Search for files with the specified extensions | `ext:jpg;png;gif`
+| `parent:<path>`  | Search for all files and folders which are stored in the folder specified by `<path>` | `parent:/home/user`
+| `size:<size>`  | Search for all files and folders with the size specified by `<size>` | `size:1Mb`, `file:size:>20gb`, `file:size:0`
 ## Escaping
 
 | Sequence  | Description | Example
