@@ -39,7 +39,7 @@ Modifiers can be applied to a search term. They can also be chained: `folder:cas
 | `contenttype:<string>`       | Match the content type of files and folders <br /> The content type is the mime type of a file <br /> <br /> **Note:** Determining the content type of a file is an expensive operation and can take a long time. It's therefor advised to first narrow down the potential results (e.g. `path:/mnt/backup/documents contenttype:pdf`)  | `contenttype:text` finds all text files, like `text/plain` or `text/css`
 | `datemodified:<date>` <br /> `dm:<date>` | Search for all files and folders which have been modified at <date> | `dm:2020` finds all files and folders which have been modified in 2020
 | `empty:`  | Search for all folders which are empty |
-| `ext:<semi-colon-seperated-list>`  | Search for files with the specified extensions | `ext:jpg;png;gif`
+| `ext:<semicolon-seperated-list>`  | Search for files with the specified extensions | `ext:jpg;png;gif`
 | `parent:<path>`  | Search for all files and folders which are stored in the folder specified by `<path>` | `parent:/home/user`
 | `size:<size>`  | Search for all files and folders with the size specified by `<size>` | `size:1Mb`, `file:size:>20gb`, `file:size:0`
 ## Escaping
