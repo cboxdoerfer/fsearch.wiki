@@ -2,16 +2,19 @@
 
 ## Operators
 
-| Operator  | Keyword | Description
-| ------------- | ------------- | ------------------------------------------------------------------------------------------ |
-| AND | _space_, `AND`, `&&` | An AND operator combines two search terms. Only results that match **both** search terms are returned.
-| OR | `OR`, `\|\|` | An OR operator combines two search terms. Results that match one or both search terms are returned.
-| NOT | `NOT`, `!` | A NOT operator negates the following search term.
-| Grouping | `(`, `)` | Search terms can be surrounded by parentheses to group them together.
+| Operator                   | Keyword              | Description
+| -------------------------- | -------------------- | ------------------------------------------------------------------------------------ |
+| AND                        | _space_, `AND`, `&&` | An AND operator combines two search terms. Only results that match **both** search terms are returned.
+| OR                         | `OR`, `\|\|`         | An OR operator combines two search terms. Results that match one or both search terms are returned.
+| NOT                        | `NOT`, `!`           | A NOT operator negates the following search term.
+| Grouping                   | `(`, `)`             | Search terms can be surrounded by parentheses to group them together.
 
 ## Wildcards
 
-TODO
+| Keyword | Description                      | Example
+| ------- | ---------------------------------|--------------------------------------------------- |
+| `*`     | Matches zero or more characters  | `*.pdf` matches `document.pdf` but also `.pdf`
+| `?`     | Matches exactly one character    | `k?ng` matches `king`, `kong`, `kung`, `k1ng`, etc.
 
 ## Escaping
 
