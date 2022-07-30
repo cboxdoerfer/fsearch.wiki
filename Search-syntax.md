@@ -34,8 +34,8 @@ Modifiers can be applied to a search term. They can also be chained: `folder:cas
 | Keyword                     | Description                      | Example
 | --------------------------- | -------------------------------- | --------------------------------------------------- |
 | `childcount:<num>`          | Search for all folders which have `<num>` children  | `childcount:1` finds all folders which only contain one file or folder
-| `childfilecount:<num>`       | Search for all folders which have `<num>` files as children  | `childfilecount:<=4` finds all folders which contain up to 4 files and an any number of folders
-| `childfoldercount:<num>`       | Search for all folders which have `<num>` folders as children  | `childfoldercount:10..20` finds all folders which contain 10 to 20 folders and an any number of files
+| `childfilecount:<num>`       | Search for all folders which have `<num>` files as children  | `childfilecount:<=4` finds all folders which contain 4 files or less and any number of folders
+| `childfoldercount:<num>`       | Search for all folders which have `<num>` folders as children  | `childfoldercount:10..20` finds all folders which contain 10 to 20 folders and any number of files
 | `contenttype:<string>`       | Match the content type of files and folders <br /> The content type is the mime type of a file <br /> <br /> **Note:** Determining the content type of a file is an expensive operation and can take a long time. It's therefor advised to first narrow down the potential results (e.g. `path:/mnt/backup/documents contenttype:pdf`)  | `contenttype:text` finds all text files, like `text/plain` or `text/css`
 | `datemodified:<date>` <br /> `dm:<date>` | Search for all files and folders which have been modified at <date> | `dm:2020` finds all files and folders which have been modified in 2020
 | `empty:`  | Search for all folders which are empty |
