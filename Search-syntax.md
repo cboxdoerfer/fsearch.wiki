@@ -18,7 +18,7 @@
 
 ## Modifiers
 
-Modifiers can be applied to a search term. They can also be chained: `folder:case:exact:(backup OR archive)`
+Modifiers can be applied to a search term. They can also be chained: `folder:case:exact:(backup OR archive)`. They're currently evaluated from left to right, but this might change in future updates.
 
 | Keyword                     | Description                      | Example
 | --------------------------- | -------------------------------- | --------------------------------------------------- |
