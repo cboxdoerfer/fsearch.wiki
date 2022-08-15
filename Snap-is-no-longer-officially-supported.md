@@ -10,7 +10,9 @@ Snap severally limits the functionality and usefulness of FSearch. For example
 
 * **USB drives can't be accessed by default:** Snap prevents applications from accessing mounted removable storage in `/media`, `/run/media` and `/mnt` by default. This can be fixed by running `sudo snap connect fsearch:removable-media` in the terminal, but many users obviously won't know about that (even though it's mentioned on the app's store page).
 
-A request to allow FSearch to circumvent those restrictions was [denied](https://forum.snapcraft.io/t/classic-confinement-for-fsearch/30523/3). Because of those reasons I don't think Snap is the right way to distribute an application like FSearch and I will stop supporting the Snap packages.
+A request to allow FSearch to circumvent those restrictions was [denied](https://forum.snapcraft.io/t/classic-confinement-for-fsearch/30523/3).
+
+Because of those reasons I don't think Snap is the right way to distribute an application like FSearch and I will stop supporting the Snap packages.
 
 
 ## How to install FSearch instead
