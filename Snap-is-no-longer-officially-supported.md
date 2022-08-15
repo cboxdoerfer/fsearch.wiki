@@ -4,7 +4,7 @@ The Snap packages of FSearch are no longer officially supported. I'm sorry for a
 
 Snap severally limits the functionality and usefulness of FSearch. For example
 
-* **Opening files doesn't work well:** FSearch as a Snap application doesn't get the permission to read the default applications for file types and Snaps have unresolved [issues](https://forum.snapcraft.io/t/opening-a-local-file-with-its-default-application/3493/6) with interacting with the system portal (a way to open files for sandboxed applications). This means opening files from FSearch often fails or opens a non-default application. For the same reason the **`Open with`** can't be populated with any applications.
+* **Opening files doesn't work well:** FSearch as a Snap application doesn't get the permission to read the default applications for file types and Snaps have unresolved [issues](https://forum.snapcraft.io/t/opening-a-local-file-with-its-default-application/3493/6) with interacting with the system portal (a way to open files for sandboxed applications). This means opening files from FSearch often fails or opens a non-default application. For the same reason the **`Open with`** menu can't be populated with any applications.
 
 * **Hidden folders can't be searched:** Snap [prevents](https://snapcraft.io/docs/home-interface) applications from accessing hidden folders in your home folder (e.g. `~/.config`) , which means FSearch can't search in them.
 
