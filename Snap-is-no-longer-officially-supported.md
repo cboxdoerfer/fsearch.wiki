@@ -19,10 +19,12 @@ Because of those reasons I don't think Snap is the right way to distribute an ap
 
 If you want to continue using FSearch in a supported way, first remove the Snap package. You can do that either by using the Ubuntu Software center or by executing `snap remove fsearch` in the terminal.
 
-Then, if you are running Ubuntu or a derivative (like Xubuntu or Linux Mint), the preferred way to install FSearch is with the official PPA. To do so simply run:
+Then, if you are running Ubuntu or a derivative (like Xubuntu or Linux Mint), the preferred way to install FSearch is with the official PPA. To do so simply run the following commands in the terminal:
 
 ```
-sudo add-apt-repository ppa:christian-boxdoerfer/fsearch-stable && sudo apt update && sudo apt install fsearch
+sudo add-apt-repository ppa:christian-boxdoerfer/fsearch-stable
+sudo apt update
+sudo apt install fsearch
 ```
 
 All other ways to install FSearch are described [here](https://github.com/cboxdoerfer/fsearch#download).
