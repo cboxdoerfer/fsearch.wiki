@@ -43,6 +43,26 @@ Modifiers can be applied to a search term. They can also be chained: `folder:cas
 | `ext:<semicolon-seperated-list>`  | Search for files with the specified extensions | `ext:jpg;png;gif`
 | `parent:<path>`  | Search for all files and folders which are stored in the folder specified by `<path>` | `parent:/home/user`
 | `size:<size>`  | Search for all files and folders with the size specified by `<size>` | `size:1Mb`, `file:size:>20gb`, `file:size:0`
+
+### Function parameter format
+
+#### `<num>`
+
+* `function:<number`: less than `number`
+* `function:>number`: greater than `number`
+* `function:<=number`: less than or equal to`number`
+* `function:>=number`: greater than or equal to `number`
+* `function:=number`: exactly equal to `number`
+* `function:number1..number2`: in between `number1` and `number2`
+
+#### `<size>`
+
+Same format as `<num>`, but also supports size suffixes: 
+* `k`, `K`, `kb`, `KB`: kilobyte
+* `m`, `M`, `mb`, `MB`: megabyte
+* `g`, `G`, `gb`, `GB`: gigabyte
+* `t`, `T`, `tb`, `TB`: terabyte
+
 ## Escaping
 
 | Sequence  | Description | Example
