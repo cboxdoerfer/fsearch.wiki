@@ -63,6 +63,22 @@ Same format as `<num>`, but also supports size suffixes:
 * `g`, `G`, `gb`, `GB`: gigabyte
 * `t`, `T`, `tb`, `TB`: terabyte
 
+#### `<date>`
+
+Same format as `<num>`, but instead of numbers you can combine with `>=`, `>`, `..`, etc., you need to use dates and date constants:
+
+* `today`, `yesterday`
+* `mon|day`, `tue|sday`, `wed|nesday`, `thu|rsday`, `fri|day`, `sat|urday`, `sun|day`
+* `jan|uary`, `feb|uary`, `mar|ch`, `apr|il`, `may`, `jun|e`, `jul|y`, `aug|ust`, `sep|tember`, `oct|ober`, `nov|ember`, `dec|ember`
+* `y`, `y-m`, `y-m-d`, `y-m-d H`, `y-m-d H:M`, `y-m-d H:M:S`
+
+* `<last|inthelast|prev|previous|this><year|month|week|day|hour|min|minute|sec|second>`
+* `<last|inthelast|prev|previous><number><years|months|weeks|days|hours|min|minutes|sec|seconds>`
+
+where `<number>` can also be spelled out: `one`, ..., `ten`, `dozen`, `hundred`
+
+So an example would be: `dm:lastfiveweeks..yesterday`
+
 ## Escaping
 
 | Sequence  | Description | Example
