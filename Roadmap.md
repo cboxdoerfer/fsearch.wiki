@@ -9,8 +9,8 @@
 * [x] Custom filters
 
 ### 0.3
-* [ ] inotify support (detect filesystem changes automatically) to limit manual database updates to a minimum
-* [ ] Make indexing certain data configurable (file size, mtime, ...)
+* [x] inotify support (detect filesystem changes automatically) to limit manual database updates to a minimum
+* [x] Make indexing certain data optional (file size, mtime, ...) (not configurable yet)
 
 ### 0.4
 * [x] Custom listview widget to improve performance
