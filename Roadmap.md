@@ -15,6 +15,7 @@
 ### 0.4
 * [x] Custom listview widget to improve performance
 * [ ] Drag and drop support
+* [ ] GTK4 port
 
 ### 0.5
 * [ ] Search history
