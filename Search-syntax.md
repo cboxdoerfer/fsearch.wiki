@@ -25,7 +25,7 @@ Modifiers can be applied to a search term. They can also be chained: `folder:cas
 | `case:` <br /> `nocase:`    | Match case <br /> ignore case    | `case:Test` finds `TestDocument.odt` but not `testdocument.odt` <br /> <br />`nocase:test` finds `TestDocument.odt` and `testdocument.odt`
 | `exact:`    | Exact match                      | `exact:test` finds `Test` and `test` but not `testdocument.odt`
 | `file:` <br /> `files:`    | Match files only                 | `file:test` finds a file named `test.odt` but won't find the folder `testfolder`
-| `folder:`  <br /> `folders:`  | Match folders only               | `file:test` finds a folder named `testfolder` but won't find the file `test.odt`
+| `folder:`  <br /> `folders:`  | Match folders only               | `folder:test` finds a folder named `testfolder` but won't find the file `test.odt`
 | `path:` <br /> `nopath:`    | Match the full path <br /> Match only the file/folder name | `path:home` finds a folder named `home` and all its children
 | `regex:` <br /> `noregex:`    | Enable regular expression <br /> Disable regular expression <br /> <br />**Note:** All reserved characters used by the FSearch search syntax (e.g. `(`, `)`, `\`)  need to be escaped properly when they're used in the regular expression. This can be achieved by surrounding the whole expression with double quotes `"`. | `file:regex:".+\.pdf$"` finds all files which have the `pdf` extension <br /> 
 
