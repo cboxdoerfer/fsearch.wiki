@@ -14,7 +14,7 @@ sudo zypper install meson intltool itstool libtool pkgconfig glib2-devel gtk3-de
 ```
 ## Arch Linux & Manjaro
 ```bash
-sudo pacman -S git meson intltool itstool pcre2 gtk3 icu
+sudo pacman -S git meson intltool itstool pcre2 gtk3 icu glib2-devel
 ```
 
 # 2. Get the source
